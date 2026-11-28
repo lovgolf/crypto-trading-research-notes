@@ -1,0 +1,40 @@
+# crypto-trading-research-notes
+
+Plain-language notes from my study of algorithmic crypto trading, including **what failed**. I'm a student exploring
+the topic with paper trading (simulated money) and offline backtests. These are learning notes, not trading advice.
+
+I wrote this because most public material on trading bots is marketing or survivorship bias. The most useful sources I found
+were people publishing negative results, so I try to do the same.
+
+## Contents
+
+| Note | What's in it |
+|---|---|
+| [01 Costs and fees](notes/01-costs-and-fees.md) | Why a trade is never free, and why small trade sizes make costs worse |
+| [02 Backtesting pitfalls](notes/02-backtesting-pitfalls.md) | How backtests flatter you, and a checklist to be harder on yourself |
+| [03 Memecoin risks and scam signs](notes/03-memecoin-risks-and-scam-signs.md) | Rug pulls, wash trading, linked wallets, and what data shows them |
+| [04 Social-media signals](notes/04-social-signals.md) | Why post counts are a weak, gameable signal |
+| [05 Trend following and timeframes](notes/05-trend-following-and-timeframes.md) | What held up (a little) and what didn't |
+| [06 What failed](notes/06-what-failed.md) | A graveyard of ideas I tested or rejected, with the reason |
+| [07 Reading hype](notes/07-reading-hype.md) | How I vet viral "free bot / 20 GitHub repos / 100x" posts safely |
+
+Related small projects (all open source, all paper-only):
+[solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit),
+[honest-crypto-backtester](https://github.com/lovgolf/honest-crypto-backtester),
+[paper-trading-bot-template](https://github.com/lovgolf/paper-trading-bot-template).
+
+## How the notes are written
+
+- Claims come with a source where one exists. Sources that sell a product, or are one person's unverified work, are labelled.
+- Numbers from my own experiments are small samples and are marked as such.
+- I deliberately leave out the exact parameters and results of my own paper-trading setups. The lessons matter more, and
+  copying someone's settings is a bad way to learn.
+
+## Disclaimer
+
+**Not financial advice.** Nothing here is a recommendation to buy or sell anything, and no profit is promised or implied.
+Most memecoin traders and most trading bots lose money. If you trade, only risk money you can afford to lose.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
