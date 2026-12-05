@@ -1,3 +1,5 @@
+![banner](assets/banner.png)
+
 # crypto-trading-research-notes
 
 Plain-language notes from my study of algorithmic crypto trading, including **what failed**. I'm a student exploring
@@ -34,6 +36,18 @@ Related small projects (all open source, all paper-only):
 
 **Not financial advice.** Nothing here is a recommendation to buy or sell anything, and no profit is promised or implied.
 Most memecoin traders and most trading bots lose money. If you trade, only risk money you can afford to lose.
+
+## More free tools
+
+Read-only research tools from the same author. None of them trade, sign or need a wallet.
+
+- [solana-token-safety-check](https://github.com/lovgolf/solana-token-safety-check): mint/freeze authority, transfer fee, LP locked %, top holders for any Solana token
+- [liquidity-volume-check](https://github.com/lovgolf/liquidity-volume-check): 24h volume vs pool liquidity, with a wash-volume warning
+- [trading-repo-safety-scanner](https://github.com/lovgolf/trading-repo-safety-scanner): scan a "free trading bot" repo for key-stealing code before you run it
+- [backtest-fee-reality-check](https://github.com/lovgolf/backtest-fee-reality-check): see how fees and slippage turn a "winning" backtest into a loser
+- [lookahead-bias-checker](https://github.com/lovgolf/lookahead-bias-checker): find backtests that secretly use tomorrow's price
+- [awesome-solana-token-safety](https://github.com/lovgolf/awesome-solana-token-safety): free checks to run before buying a Solana token, and their limits
+- [solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit) · [honest-crypto-backtester](https://github.com/lovgolf/honest-crypto-backtester) · [paper-trading-bot-template](https://github.com/lovgolf/paper-trading-bot-template)
 
 ## License
 
