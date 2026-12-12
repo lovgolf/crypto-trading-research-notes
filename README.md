@@ -2,6 +2,8 @@
 
 # crypto-trading-research-notes
 
+![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Plain-language notes from my study of algorithmic crypto trading, including **what failed**. I'm a student exploring
 the topic with paper trading (simulated money) and offline backtests. These are learning notes, not trading advice.
 
@@ -31,6 +33,12 @@ Related small projects (all open source, all paper-only):
 - Numbers from my own experiments are small samples and are marked as such.
 - I deliberately leave out the exact parameters and results of my own paper-trading setups. The lessons matter more, and
   copying someone's settings is a bad way to learn.
+
+## Limits
+
+- These are learning notes from one person, not peer-reviewed research.
+- Numbers come from small samples and public sources, and can be out of date. Check the source before relying on any of them.
+- There is no code to run here. For code, see the tools linked below.
 
 ## Disclaimer
 
